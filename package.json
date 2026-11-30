@@ -57,7 +57,7 @@
     "eslint": "^10.0.0",
     "gulp": "^5.0.1",
     "jest": "^30.2.0",
-    "n8n-workflow": "^2.16.0",
+    "n8n-workflow": "^3.4.1",
     "orval": "^8.0.3",
     "prettier": "^3.8.1",
     "ts-jest": "^29.4.15",
